@@ -56,7 +56,7 @@
     "@types/react-test-renderer": "19.3.0",
     "babel-jest": "29.6.3",
     "babel-plugin-module-resolver": "5.0.0",
-    "detox": "20.26.2",
+    "detox": "20.51.4",
     "eslint": "8.57.0",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-react": "7.36.1",
